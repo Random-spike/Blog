@@ -6,7 +6,7 @@
   <link href="https://random-spike.github.io/Blog/atom.xml" rel="self"/>
   
   <link href="https://random-spike.github.io/Blog/"/>
-  <updated>2026-05-05T03:19:21.660Z</updated>
+  <updated>2026-12-19T16:03:00.549Z</updated>
   <id>https://random-spike.github.io/Blog/</id>
   
   <author>
@@ -15,6 +15,31 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>test</title>
+    <link href="https://random-spike.github.io/Blog/test/"/>
+    <id>https://random-spike.github.io/Blog/test/</id>
+    <published>2026-12-19T16:05:00.000Z</published>
+    <updated>2026-12-19T16:03:00.549Z</updated>
+    
+    <content type="html"><![CDATA[<h1 id="test"><a href="#test" class="headerlink" title="test"></a>test</h1><p>这是一篇测试文章，用来确认博客发布流程是否正常。</p><p>Time: 2026-12-20 00:05 (Asia&#x2F;Shanghai)</p>]]></content>
+    
+    
+      
+      
+    <summary type="html">&lt;h1 id=&quot;test&quot;&gt;&lt;a href=&quot;#test&quot; class=&quot;headerlink&quot; title=&quot;test&quot;&gt;&lt;/a&gt;test&lt;/h1&gt;&lt;p&gt;这是一篇测试文章，用来确认博客发布流程是否正常。&lt;/p&gt;
+&lt;p&gt;Time: 2026-12-20 00:05 (Asia&amp;#</summary>
+      
+    
+    
+    
+    <category term="闲话" scheme="https://random-spike.github.io/Blog/categories/%E9%97%B2%E8%AF%9D/"/>
+    
+    
+    <category term="test" scheme="https://random-spike.github.io/Blog/tags/test/"/>
+    
+  </entry>
   
   <entry>
     <title>吴中行脚录</title>
@@ -527,33 +552,6 @@
 &lt;p&gt;由于水平实在太菜其实不想写，但不知道为什么还是写了。&lt;/p&gt;
 &lt;/blockquote&gt;
 &lt;h</summary>
-      
-    
-    
-    
-    <category term="学习&amp;文化课" scheme="https://random-spike.github.io/Blog/categories/%E5%AD%A6%E4%B9%A0-%E6%96%87%E5%8C%96%E8%AF%BE/"/>
-    
-    
-    <category term="游记" scheme="https://random-spike.github.io/Blog/tags/%E6%B8%B8%E8%AE%B0/"/>
-    
-    <category term="数学建模" scheme="https://random-spike.github.io/Blog/tags/%E6%95%B0%E5%AD%A6%E5%BB%BA%E6%A8%A1/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>IMMC冬季赛游记</title>
-    <link href="https://random-spike.github.io/Blog/IMMC%E5%86%AC%E5%AD%A3%E8%B5%9B%E6%B8%B8%E8%AE%B0/"/>
-    <id>https://random-spike.github.io/Blog/IMMC%E5%86%AC%E5%AD%A3%E8%B5%9B%E6%B8%B8%E8%AE%B0/</id>
-    <published>2025-02-14T15:15:46.000Z</published>
-    <updated>2025-12-31T22:13:48.741Z</updated>
-    
-    <content type="html"><![CDATA[<h2 id="前言"><a href="#前言" class="headerlink" title="前言"></a>前言</h2><p>感觉每次游记都会晚差不多一个月才发。&#x2F;qd</p><h2 id="Day0-1-22"><a href="#Day0-1-22" class="headerlink" title="Day0 1.22"></a>Day0 1.22</h2><p>秋季赛摸鱼，很自然的没进复赛，因此要进复赛也只有冬季赛的机会了。但似乎这个观念我几个小时就忘记了。</p><p>记得这天晚上5点国服荒野乱斗更新了巴斯光年，印象还是挺深的。<br>荒野状态：</p><table><thead><tr><th>巴斯光年</th><th>铲子</th><th>瑟奇</th><th>阿方</th></tr></thead><tbody><tr><td>1002</td><td>1011</td><td>1002</td><td>245</td></tr></tbody></table><p>晚上8点踩点到501.<br>由于是第一天，我们开始看题。</p><ul><li>A，物理+数学题，题目背景是跳绳，看起来最简单最熟悉，事实恰恰相反，但我们最开始没看出来。</li><li>B，感觉是OI+数学？具体内容是数据中心服务器资源分配计算。退役了一段时间了，都已经不想看了。</li><li>C，没仔细看，数学+跨学科？最开始挺有兴趣的，因为看起来难度适中，后来仔细发现了是初中题。</li></ul><p>选题：A。一个踩坑的开始。  因为急于玩巴斯光年（）我从晚上8点玩到了凌晨4点。  其中，我和PKL在晚上12:00去操场踢球，其中叫过zme和mcy，zme推脱掉了。  操场踢球路上，我们遇到了一个保安，但是他没有保安标配手电筒，所以我还是不知道他是谁。我发出了一些奇怪且声音比较大的声响，然后快速逃跑，他跟了一段，我们到操场的时候已经把他甩掉了。</p><hr><p>到了操场，发现不仅啥也看不见而且没有足球，于是我们去体育馆拿。这里发生了一些诡异的事情。  PKL注意到了体育馆5楼篮球场的灯并没有关，并且发现体育馆的门都没有锁，可以直接进去，于是我们进去了漆黑的体育馆拿球。期间我想吓PKL（氛围的确比较诡异），PKL没有被比较大的吓到。通过对比得出结论，zme这么容易被吓肯定心里有鬼。  去器材室拿了球后开始踢球，具体规则是全场乱斗足球1v1，3局2胜。  —</p><p>最开始我体力充足，先进1球。然后瞬间累垮，经过挣扎还是被禁一球。</p><p>之后艰难得打了几个回合，我已经彻底废掉了，直接躺在地上诈尸10min，PKL居然还趁人之危拍照。</p><p>休息一会后精疲力尽地用爆发速度又进了一个球，已经感觉生不如死了。PKL突然发现体育馆5楼的灯关掉了。我们开始觉得不对劲起来，但还是保证看乐子的心态对待，开始给体育馆里面放千本习试图对体育馆内可能的生物进行魔怔洗脑。我们把这件事情添油加醋的告诉zme，zme已经被吓到了。</p><p>我们回寝室了，PKL作息很规律，3点就睡了，我还在玩巴斯光年。因为我遇到了很给力的队友，玩甲虫争夺，配置：查克+巴斯光年（我）+拜瑞。我们玩了20局，后面他们就去睡觉了，其中最长连胜12局。<br><img                       lazyload                     src="/images/loading.svg"                     data-src="https://imgse.com/i/pEKMhI1"                                     ></p><table><thead><tr><th>巴斯光年</th><th>铲子</th><th>瑟奇</th><th>阿方</th></tr></thead><tbody><tr><td>612</td><td>1000</td><td>820</td><td>102</td></tr></tbody></table><p>凌晨4点还是去睡觉了。</p><h2 id="Day1-1-23"><a href="#Day1-1-23" class="headerlink" title="Day1 1.23"></a>Day1 1.23</h2><p>9点起床，早上起来开始维修电脑软件，维修到13:00，去吃午饭。</p><p>下午我们发现跳绳问题其实挺难的，根据前人的经验发现这个问题需要比较复杂的微积分来解。不过好在找到了类似的悬链线结构，但对于参数处理还是有比较大的问题，jym让我们拿绳子模拟。</p><p>经过我的观察，我发现了一根大于3m长的拖线板，感觉很合适，经过一番调整开始拿拖线板跳绳，但感觉没啥结果。  下午的时候荒野乱斗国服发步了冰球模式+乱斗篮球。我立刻去玩，结果一不小心铲子开始掉杯，（之前已经有3次大规模掉杯的情况），相较于上一次掉了将近200杯，这次打相对熟悉一点的宝石和足球模式并没幅度很大，大部分情况在970上下浮动，最低942杯。但是我用了3个小时+才打回1005杯。  晚上去汉堡王吃饭。我和PKL与mcy，zme，zyx一起去的。发现zme一点都不饿。肯定是和别人已经吃过一顿了。  晚上开始继续思考这个奇怪的绳子，发现了奇奇怪怪的一堆问题，各种打破认知的理论和结果被计算出来，感觉废了。</p><hr><p>srds荒野乱斗还是要玩的。  晚上吃了泡面，藤椒牛肉面，没藤椒没牛肉。我和PKL看了些荒野乱斗名场面和神奇操作。  巴斯光年  铲子</p><table><thead><tr><th>巴斯光年</th><th>铲子</th><th>瑟奇</th><th>阿方</th></tr></thead><tbody><tr><td>755</td><td>1000</td><td>820</td><td>102</td></tr></tbody></table><p>我还打了一些排位赛和其他角色。</p><p>凌晨5点睡的。</p><h2 id="Day2-1-24"><a href="#Day2-1-24" class="headerlink" title="Day2 1.24"></a>Day2 1.24</h2><p>早上还在思考绳子的问题，继续写论文。论文部分只是把引理和铺垫推算写了出来，不过这些也已经复杂了，用ChatGPT学习了一些相关的知识。</p><p>下午继续搞模型，我们只能改悬链线推理过程开始一点点修，修了1个下午，期间些许玩了一会荒野乱斗，将送的118宝石购买了网监阿方，好像折算后比超稀有皮肤宝石价格贵一点（pizza活动），买完后还剩了不少pizza片，很赚。  <img                       lazyload                     src="/images/loading.svg"                     data-src="https://imgse.com/i/pEKMTxO"                                     >  —  —</p><hr><p>晚上在熬夜加班的时候去看望了mcy，他给我们展示了cxm和jym徽章，发现cxm有4种款式，jym只有一种。</p><p>  <img                       lazyload                     src="/images/loading.svg"                     data-src="https://imgse.com/i/pEKM5Px"                                     >  </p><p>  我带了一个cxm的回去。（我记得社团义卖好像要十几块）白嫖真不错。  晚饭汉堡王。</p><p>11:00吃番茄鸡蛋泡面，学习了一些英雄的瞄准走位技术，感觉学到了不少，和PKL玩友谊赛练习，赢了不少，我主要用了黑鸦，柯尔特，格斯，佩佩，最大的感觉是佩佩空图1v1直接薄纱了。</p><p>凌晨1:00去玩大逃杀，具体规则是我和xhy抓人，其他人（cyl，wyz，pkl，dzx，hm，以及10公里外在家观摩的qsy）可以藏在学校1楼的空旷空间内，20min，微信定位。</p><p>hm激情跳舞。</p><p>hm比较抽象，他的定位器是偏移大约20米的，也就是说，我们在学校里，他可以瞬移到学校外面。hm位置显示在高中部区域，我已经猜到了他会躲在灌木丛里面，仔细的搜查了食堂和高中部的灌木丛，最后发现他在初中部草丛里面。</p><p>不过最后只有xhy抓到了pkl，其他人都没被抓到。</p><p>这天晚上我并没有摆烂，开始狂赶论文，写到第一部分8页后，就等第二天算的数据了。</p><p>凌晨5点睡的觉。</p><table><thead><tr><th>巴斯光年</th><th>铲子</th><th>瑟奇</th><th>阿方</th></tr></thead><tbody><tr><td>873</td><td>1002</td><td>880</td><td>192</td></tr></tbody></table><h2 id="Day3-1-25"><a href="#Day3-1-25" class="headerlink" title="Day3 1.25"></a>Day3 1.25</h2><p>早上写论文套话部分+程序。  下午开始摆烂，巴斯光年开始冲杯，12:50达到千杯（1002）。（最终状态10连胜，不过最后被lsq这个sb要求组队打断了，lsq技术相比于lzc还是菜的多）  —  —</p><p>—&#x3D;</p><p><img                       lazyload                     src="/images/loading.svg"                     data-src="https://imgse.com/i/pEKMIG6"                                     >  紧接着稍微推进了一下程序进展后继续玩荒野乱斗，开始玩瑟奇。从820杯开始全程玩宝石。上杯过程虽历经坎坷但还是顺利完成千杯（1002）。其中，有一局最终状态是以28:0宝石数量结束的。  <img                       lazyload                     src="/images/loading.svg"                     data-src="https://imgse.com/i/pEKMoRK"                                     >  期间披萨活动还冲到了榜一。</p><p><img                       lazyload                     src="/images/loading.svg"                     data-src="https://imgse.com/i/pEKMOZd"                                     ><br>晚上吃了红烧牛肉面的泡面。和PKL继续打工，解决了1部分的论文以及程序后，我也开始搞问题2，发现其中超越方程要用牛顿迭代法解出来，只能现学了，最后还是把程序写了出来。</p><p>其实晚上最主要还是看了球赛，曼城打切尔西的。最开始2分钟切尔西进了一球，我开始嘲讽zme。zme立下豪言说曼城赢了让我品尝仔咪，看到曼城后面状态越来越好，我立刻改变阵营。当zme提到让101品尝仔咪得时候，立刻认为很恶心。zme传奇双标王。&#x2F;wx</p><p>凌晨5点睡的觉.荒野乱斗看到了一些神奇的名字。<code>玩铲子四马（表情包）</code>，这个人在玩铲子。</p><p>还有：<br><img                       lazyload                     src="/images/loading.svg"                     data-src="https://imgse.com/i/pEKMXdA"                                     ></p><p>还有不少逆天的懒得找了。</p><table><thead><tr><th>巴斯光年</th><th>铲子</th><th>瑟奇</th><th>阿方</th></tr></thead><tbody><tr><td>1002</td><td>1011</td><td>1002</td><td>245</td></tr></tbody></table><h2 id="Day4-1-26"><a href="#Day4-1-26" class="headerlink" title="Day4 1.26"></a>Day4 1.26</h2><p>最后一天了，上午玩游戏。</p><p>下午开始搞格式，发现了问题2不少漏洞，立刻修理了，算出了感觉合情合理的结果。搞得时间蛮久的。</p><p>最后交上去了。这次还是找了不少好玩的zzmg内容的，鬼畜音乐还是很好听的。包括关于jzm的一些，也有乳透社乳包的一些。成功洗脑了PKL。</p><h2 id="后记"><a href="#后记" class="headerlink" title="后记"></a>后记</h2><p>1.28 格里夫9级千杯。</p><p>1.29 开出有5个物品的超级宝箱（64金币，86战力能量，黑鸦瞄具，弗兰肯星辉，查克）</p><p>2.4 阿方千杯（全程打了86%的5v5,13% 3v3,2的双人荒野乱斗（和lsq组队，被坑了不少杯））</p>]]></content>
-    
-    
-      
-      
-    <summary type="html">&lt;h2 id=&quot;前言&quot;&gt;&lt;a href=&quot;#前言&quot; class=&quot;headerlink&quot; title=&quot;前言&quot;&gt;&lt;/a&gt;前言&lt;/h2&gt;&lt;p&gt;感觉每次游记都会晚差不多一个月才发。&amp;#x2F;qd&lt;/p&gt;
-&lt;h2 id=&quot;Day0-1-22&quot;&gt;&lt;a href=&quot;#Day0-1-22&quot;</summary>
       
     
     
